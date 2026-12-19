@@ -23,4 +23,10 @@ Gemini’s interface gave me a specific time to try video again: **December 19 a
 
 This is an independent case study of an observed interaction, not a comparison of vendor policies, a billing audit, or a backend test. The reset notice was transcribed by the evaluator; the original screenshot is not yet included. Statements that the tool had been called are model reports, not tool logs. I did not test resumption after the listed reset time.
 
-**Disclosure:** I wrote the follow-up prompts and ran the interaction. AI tools helped me review the replies.
+## Attribution and reuse
+
+**Research lead:** Aqueelah Emanuel, Founder of AQ’S CORNER LLC | [aqscorner.com](https://aqscorner.com).
+
+I led the investigation of Gemini’s video-generation restriction, wrote the follow-up prompts, conducted the interaction, and challenged the explanations against the available evidence. AI tools assisted with reviewing the replies and preparing the research documentation. The reset notice was transcribed; the original screenshot and backend logs are not included. Assistant statements do not establish the internal quota mechanism.
+
+© 2026 AQ’S CORNER LLC. All rights reserved in the original research, analysis and documentation except as expressly granted by any existing license. This notice does not change existing license terms or grant a new license. Third-party product names, screenshots, data, instructional materials and quoted material remain subject to their respective rights. Please credit Aqueelah Emanuel / AQ’S CORNER LLC and link to this repository when referencing the research.
